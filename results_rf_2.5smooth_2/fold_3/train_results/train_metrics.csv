@@ -1,0 +1,2 @@
+gradient_rmse,gradient_dummy_rmse,gradient_rrmse,gradient_corr,crossfall_rmse,crossfall_dummy_rmse,crossfall_rrmse,crossfall_corr,train_samples
+0.870912036283043,1.1508217800214338,0.7567740300032084,0.6675170643368137,1.6199704139030775,2.516918191553756,0.6436325262134904,0.775794230939467,354

@@ -1,0 +1,2 @@
+test_gradient_rmse,test_gradient_dummy_rmse,test_gradient_rrmse,test_gradient_corr,test_crossfall_rmse,test_crossfall_dummy_rmse,test_crossfall_rrmse,test_crossfall_corr,test_samples
+2.023794655829575,1.195304749227648,1.6931202332589799,0.488869903351309,0.7259809459254515,0.4270711968308497,1.6999061311345969,0.49106904097662474,66
